@@ -1,0 +1,6 @@
+{
+  "appId": "com.faithinmotion.app",
+  "appName": "Faith in Motion",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}
